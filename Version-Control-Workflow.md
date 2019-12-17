@@ -1,3 +1,5 @@
+Quick and simple Git guide: https://rogerdudler.github.io/git-guide/
+
 # Setup
 All workflow will be done using git on the Linux/Unix CLI. To check if git is installed, run `git --version`. If it isn't installed, use apt-get or Homebrew to install. If you are unsure how to do this, Google is your best friend :)
 * On Ubuntu: `sudo apt-get install git`
