@@ -22,8 +22,8 @@ You will need to fork this repository to your own GitHub and then clone the fork
 ### Setup procedure
 1. Fork this repository to your private user namespace using the GitHub UI.
 2. Navigate to the directory of your choice through the Unix CLI. (e.g. `cd ~/Documents` to clone in your Documents folder)
-3. Clone the forked repository to your local machine by running `git clone https://github.com/<your-namespace>/PlanForGrad. Git will by default set a remote to the forked repository called `origin`.
-4. Set another remote to the original repository with `git remote add upstream https://github.com/park-junha/PlanForGrad.
+3. Clone the forked repository to your local machine by running `git clone https://github.com/<your-namespace>/PlanForGrad`. Git will by default set a remote to the forked repository called `origin`.
+4. Set another remote to the original repository with `git remote add upstream https://github.com/park-junha/PlanForGrad`.
 ### Verification
 Run `git remote -v` to see all remotes. If you see a fetch and push to origin (remote to your forked repository) and a fetch and push to upstream (remote to this repository), you're all set.
 ## Workflow
