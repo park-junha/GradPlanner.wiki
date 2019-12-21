@@ -52,5 +52,5 @@ Once you are ready to finalize your branch to the master copy of the project, yo
 6. Push to your forked repository by running `git push -u origin feature/Feature-Name`, or `git push --force origin feature/Feature-Name` if you've already pushed to the fork previously.
 7. Open a Pull Request using GitHub's UI to notify the maintainer of the original repository that your rebased branch is ready to be merged.
 8. Once the branch on the fork is merged into the original repository's master branch, the local branches on both the repository and its fork can be deleted.
-### Questions
+# Questions
 If you need help with any of these, contact jpark3@scu.edu
