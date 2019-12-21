@@ -1,4 +1,4 @@
-Refer to https://medium.com/singlestone/a-git-workflow-using-rebase-1b1210de83e5
+Refer to https://medium.com/singlestone/a-git-workflow-using-rebase-1b1210de83e5 for a more detailed guide.
 
 # Git CLI Installation
 All workflow will be done using git on the Linux/Unix CLI. 
