@@ -1,6 +1,6 @@
 To run the application on a local machine, you will need to setup a Python 3 virtual environment and run it through there.
 
-## Running
+## Running the web app
 1. Activate your virtual environment with `source ~/.virtualenv/PlanForGrad/bin/activate`. If you haven't yet created it, see below section.
 2. Navigate to your local repository.
 3. Run `python3 main.py`
