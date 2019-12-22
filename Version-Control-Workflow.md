@@ -1,21 +1,5 @@
-Refer to https://medium.com/singlestone/a-git-workflow-using-rebase-1b1210de83e5 for a more detailed guide.
+If you don't have Git installed on your Unix CLI, refer here: https://github.com/park-junha/PlanForGrad/wiki/Install-Git-CLI
 
-# Git CLI Installation
-All workflow will be done using git on the Linux/Unix CLI. 
-
-To check if git is installed, run `git --version`. If it isn't installed, follow the steps below. You can find information on Git [here](https://git-scm.com/).
-## Ubuntu / Debian
-Run `sudo apt-get update && sudo apt-get install git`
-## MacOS
-Make sure you have Homebrew installed. 
-When you do, run: `brew install git`
-
-If you do not have Homebrew, install Homebrew by running:
-`ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
-## Windows
-Click [here](https://docs.microsoft.com/en-us/windows/wsl/install-win10) to enable the Windows Subsystem for Linux. Choose a Linux distro (perhaps Ubuntu), and then refer to above to install.
-
-# Workflow
 This workflow will follow a procedure using `git rebase`. Contributers will fork the repository and each work in their own fork. All pushes to and rebases of local branches will be done in individual forks, and only fully rebased branches ready to be merged to master will be pushed to the original repository.
 ## Getting started
 You will need to fork this repository to your own GitHub and then clone the forked copy on your machine. 
@@ -52,5 +36,6 @@ Once you are ready to finalize your branch to the master copy of the project, yo
 6. Push to your forked repository by running `git push -u origin feature/Feature-Name`, or `git push --force origin feature/Feature-Name` if you've already pushed to the fork previously.
 7. Open a Pull Request using GitHub's UI to notify the maintainer of the original repository that your rebased branch is ready to be merged.
 8. Once the branch on the fork is merged into the original repository's master branch, the local branches on both the repository and its fork can be deleted.
-# Questions
-If you need help with any of these, contact jpark3@scu.edu
+## Questions
+- Refer to https://medium.com/singlestone/a-git-workflow-using-rebase-1b1210de83e5 for a more detailed guide.
+- If you need help with any of these, contact jpark3@scu.edu
