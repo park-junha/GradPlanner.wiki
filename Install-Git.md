@@ -3,7 +3,7 @@ Workflow will be done using Git on the Unix CLI. To check if git is installed, r
 ### Ubuntu / Debian
 Run `sudo apt-get update && sudo apt-get install git`
 
-### MacOS
+### macOS
 Make sure you have Homebrew installed. 
 When you do, run: `brew install git`
 
