@@ -4,7 +4,7 @@ To run the application on a local machine, you will need to setup a Python 3 vir
 1. Activate your virtual environment with `source ~/.virtualenv/PlanForGrad/bin/activate`. If you haven't yet created it, see below section.
 2. Navigate to your local repository.
 3. Run `python3 main.py`
-4. Open your browser and navigate to `localhost:5000` on your browser to access the frontend.
+4. Open your browser and navigate to `localhost:5000` on your web browser to access the frontend.
 
 ## Setting up the virtual environment
 1. Run `mkdir ~/.virtualenv` to make a folder for your environment in your Home directory.
