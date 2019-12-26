@@ -5,6 +5,7 @@ If you don't have the repository already, run `git clone https://github.com/park
 If you are running the master copy of the app, **make sure your master is up to date:** `git checkout master && git pull`.
 
 ## Running the web app
+Make sure your local mysql is all [set up.](https://github.com/park-junha/PlanForGrad/wiki/Setup-MySQL)
 1. Activate your virtual environment with `source ~/.virtualenv/PlanForGrad/bin/activate`. If you haven't yet created it, see below section.
 2. Navigate to your local repository.
 3. Run `python3 main.py`
