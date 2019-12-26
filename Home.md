@@ -1,6 +1,5 @@
-Run `git clone https://github.com/park-junha/PlanForGrad/` to get the repository on your machine.
+Run `git clone https://github.com/park-junha/PlanForGrad/` to get the repository on your machine. You can refer [here](https://github.com/park-junha/PlanForGrad/wiki/Install-Git) to install Git.
 
-## Important stuff
-[Run the app](https://github.com/park-junha/PlanForGrad/wiki/Running)
+You will also need to setup a mysql database on your local machine. Refer [here.](https://github.com/park-junha/PlanForGrad/wiki/Setup-MySQL)
 
-[Install Git](https://github.com/park-junha/PlanForGrad/wiki/Install-Git)
+Then, [run the app](https://github.com/park-junha/PlanForGrad/wiki/Running) :)
