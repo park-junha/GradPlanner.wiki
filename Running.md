@@ -10,7 +10,7 @@ You will need Python3 and Pip3. If you don't have them, read [this](https://gith
 ## Running the web app
 Make sure your local mysql is all [set up.](https://github.com/park-junha/PlanForGrad/wiki/Setup-MySQL)
 1. Activate your virtual environment with `source ~/.virtualenv/PlanForGrad/bin/activate`. If you haven't yet created it, see below section.
-2. Navigate to your local repository.
+2. Navigate to your local repository. (`cd <path-to-repository>`)
 3. Run `python3 main.py`
 4. Open your browser and navigate to `localhost:5000` on your web browser to access the frontend.
 
@@ -18,5 +18,5 @@ Make sure your local mysql is all [set up.](https://github.com/park-junha/PlanFo
 1. Run `mkdir ~/.virtualenv` to make a folder for your environment in your Home directory.
 2. Run `python3 -m venv ~/.virtualenv/PlanForGrad` to make the virtual environment. You don't have to name it PlanForGrad.
 3. Active it with `source ~/.virtualenv/PlanForGrad/bin/activate`.
-4. Navigate to your local repository.
+4. Navigate to your local repository. (`cd <path-to-repository>`)
 5. Run `pip3 install -r requirements.txt` to install Python dependencies to the virtual environment.
