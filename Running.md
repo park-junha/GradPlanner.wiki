@@ -2,7 +2,7 @@ To run the application on a local machine, you will need to setup a Python 3 vir
 
 If you don't have the repository already, run `git clone https://github.com/park-junha/PlanForGrad`. Info on Git installation [here.](https://github.com/park-junha/PlanForGrad/wiki/Install-Git)
 
-If you are running the master copy of the app, **make sure your master is up to date:** `git checkout master && git pull`.
+If you are running the master copy of the app, **make sure your master is up to date:** `git checkout master && git pull`. You don't need to run this if you just cloned the repository.
 
 ## Install Python3 and Pip3
 You will need Python3 and Pip3. If you don't have them, read [this](https://github.com/park-junha/PlanForGrad/wiki/Install-Python3-and-Pip3) to install.
