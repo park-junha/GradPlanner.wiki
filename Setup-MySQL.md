@@ -5,7 +5,9 @@ You will need to setup a mysql database on your local machine in order to test t
 `sudo apt-get update && sudo apt-get install mysql`
 ### macOS
 Use Homebrew to install:
-`brew install mysql`
+1. `brew install mysql`
+2. `brew tap homebrew/services` to install Services
+3. `brew services start mysql` to start MySQL
 
 If you don't have it, use `ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"` to install it.
 
