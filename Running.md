@@ -19,4 +19,4 @@ Make sure your local mysql is all [set up.](https://github.com/park-junha/PlanFo
 2. Run `python3 -m venv ~/.virtualenv/PlanForGrad` to make the virtual environment. You don't have to name it PlanForGrad.
 3. Active it with `source ~/.virtualenv/PlanForGrad/bin/activate`.
 4. Navigate to your local repository.
-5. Run `pip3 install -r requirements.txt` to install Python dependencies.
+5. Run `pip3 install -r requirements.txt` to install Python dependencies to the virtual environment.
