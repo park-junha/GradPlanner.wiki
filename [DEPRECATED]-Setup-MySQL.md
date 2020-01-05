@@ -1,3 +1,5 @@
+**DEPRECATED BY [#6](https://github.com/park-junha/PlanForGrad/issues/6)**
+
 You will need to setup a mysql database on your local machine in order to test the web app. To do that, you will need to install `mysql` onto your machine.
 
 ## Installation
