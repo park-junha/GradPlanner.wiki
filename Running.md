@@ -15,7 +15,7 @@ You will need Python3 and Pip3. If you don't have them, read [this](https://gith
 5. Run `pip3 install -r requirements.txt` to install Python dependencies to the virtual environment.
 
 ## Running the web app
-Make sure your local mysql is all [set up.](https://github.com/park-junha/PlanForGrad/wiki/Setup-MySQL)
+~~Make sure your local mysql is all [set up.](https://github.com/park-junha/PlanForGrad/wiki/Setup-MySQL)~~
 1. Activate your virtual environment with `source ~/.virtualenv/PlanForGrad/bin/activate`. If you haven't yet created it, see below section.
 2. Navigate to your local repository. (`cd <path-to-repository>`)
 3. Run `python3 main.py`
