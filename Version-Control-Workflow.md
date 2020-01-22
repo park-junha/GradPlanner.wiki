@@ -1,41 +1,27 @@
 If you don't have Git installed on your Unix CLI, refer here: https://github.com/park-junha/PlanForGrad/wiki/Install-Git-CLI
 
-This workflow will follow a procedure using `git rebase`. Contributers will fork the repository and each work in their own fork. All pushes to and rebases of local branches will be done in individual forks, and only fully rebased branches ready to be merged to master will be pushed to the original repository.
-## Getting started
-You will need to fork this repository to your own GitHub and then clone the forked copy on your machine. 
-### Setup procedure
-1. Fork this repository to your private user namespace using the GitHub UI.
-2. Navigate to the directory of your choice through the Unix CLI. (e.g. `cd ~/Documents` to clone in your Documents folder)
-3. Clone the forked repository to your local machine by running `git clone https://github.com/<your-namespace>/PlanForGrad`. Git will by default set a remote to the forked repository called `origin`.
-4. Set another remote to the original repository with `git remote add upstream https://github.com/park-junha/PlanForGrad`.
+You will need to clone this repository to your local machine. 
+1. Navigate to the directory of your choice through the Unix CLI. (e.g. `cd ~/Documents` to clone in your Documents folder)
+2. Clone the forked repository to your local machine by running `git clone https://github.com/park-junha/PlanForGrad`. Git will by default set a remote to the forked repository called `origin`.
 ### Verification
-Run `git remote -v` to see all remotes. If you see a fetch and push to origin (remote to your forked repository) and a fetch and push to upstream (remote to this repository), you're all set.
+Run `git remote -v` to see all remotes. If you see a fetch and push to origin, you're all set.
 ## Workflow
 Once your local repository is all set up, we can begin workflow.
 ### Verify master is up to date
 Before beginning work on a new feature or issue, make sure your forked master is up to date with the upstream master.
-1. Run `git fetch upstream` to fetch all updates on the whole project
-2. Run `git checkout master && git merge upstream/master` to make sure your local master is up to date.
+1. Run `git checkout master && git pull` to make sure your local master is up to date.
 ### Create a local branch
-Each new feature, bugfix, etc. will be done in a new local branch. Each commit to the branch will only be pushed to the forked repository.
-1. Create a new local branch on your repository: `git checkout -b feature/Feature-Name` or `git checkout -b bugfix/Bugfix-Name`
-2. Run `git status` to highlight untracked or unsaved changes in red and tell you what local branch you are on
-3. Use `git add` to add files you wish to track.
+2. Create a new local branch on your repository for each new issue, such as a feature or a bug fix: `git checkout -b feature/Feature-Name` or `git checkout -b bugfix/Bugfix-Name`
+3. Run `git status` to highlight untracked or unsaved changes in red and tell you what local branch you are on
+4. Use `git add` to add files you wish to track.
     - You can add a single file with `git add <filename>`
     - Add everything with `git add *` or `git add .`
     - Discard changes on a file with `git checkout -- <filename>`
-4. When you are sure of your changes, run `git commit -m "Commit Message"`, with a brief summary of your changes
-5. Synchronize your changes with the remote repository on GitHub by running `git push -u origin feature/Feature-Name`.
+5. When you are sure of your changes, run `git commit -m "Commit Message"`, with a brief summary of your changes
+6. Synchronize your changes with the remote repository on GitHub by running `git push -u origin feature/Feature-Name`.
 ### Finalize changes
-Once you are ready to finalize your branch to the master copy of the project, you will squash your branch's commit history to 1 commit, rebase the branch, and then open a pull request.
-1. First, make sure your local master is up to date by running `git fetch upstream`. Your local upstream/master will now contain any new commits added to the original repository's master branch.
-2. Run `git rebase -i upstream/master` to start the rebase process. An editor will open a log of commits.
-3. Squash all commits to 1 commit. `pick` only the first commit and `squash` every other commit. Save and exit the editor.
-4. You may need to fix some merge conflicts. Simply run `git status` to see which files need to be manually fixed and then add them with `git add`. Finish with `git rebase --continue`
-5. Another editor will appear asking for a commit message for your new single, consolidated commit. Write a description of the branch's work as a whole, save, and exit the editor.
-6. Push to your forked repository by running `git push -u origin feature/Feature-Name`, or `git push --force origin feature/Feature-Name` if you've already pushed to the fork previously.
-7. Open a Pull Request using GitHub's UI to notify the maintainer of the original repository that your rebased branch is ready to be merged.
-8. Once the branch on the fork is merged into the original repository's master branch, the local branches on both the repository and its fork can be deleted.
+When you have finished your work on your local branch and are ready to have it merged to `master`, propose a Pull Request for the lead developer to see.
+1. Open a Pull Request using GitHub's UI to notify the maintainer of the repository that your branch is ready to be merged.
+2. Once the branch merged into the original repository's master branch, the local and remote branches can be deleted.
 ## Questions
-- Refer to https://medium.com/singlestone/a-git-workflow-using-rebase-1b1210de83e5 for a more detailed guide.
 - If you need help with any of these, contact jpark3@scu.edu
