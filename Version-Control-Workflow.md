@@ -2,8 +2,8 @@ If you don't have Git installed on your Unix CLI, refer here: https://github.com
 
 You will need to clone this repository to your local machine. 
 1. Navigate to the directory of your choice through the Unix CLI. (e.g. `cd ~/Documents` to clone in your Documents folder)
-2. Clone the forked repository to your local machine by running `git clone https://github.com/park-junha/PlanForGrad`. Git will by default set a remote to the forked repository called `origin`.
-3. Run `git remote -v` to see all remotes. If you see a fetch and push to origin, you're all set.
+2. Clone the repository to your local machine by running `git clone https://github.com/park-junha/PlanForGrad`. Git will by default set a remote to the repository called `origin`.
+3. Run `git remote -v` to see remotes. If you see a fetch and push to origin, you're all set.
 ## Workflow
 Once your local repository is all set up, we can begin workflow.
 ### Verify master is up to date
