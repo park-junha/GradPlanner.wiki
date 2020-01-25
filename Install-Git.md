@@ -10,5 +10,5 @@ When you do, run: `brew install git`
 If you do not have Homebrew, install Homebrew by running:
 `ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
 
-### Windows
+### Windows 10
 https://gitforwindows.org/
