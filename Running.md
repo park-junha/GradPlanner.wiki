@@ -6,7 +6,7 @@ If you are running the master copy of the app, **make sure your master is up to 
 
 **You will need Python3 and Pip3. If you don't have them, read [this](https://github.com/park-junha/PlanForGrad/wiki/Install-Python3-and-Pip3) to install.**
 
-## Running on macOS
+## macOS / Linux
 ### Setting up the virtual environment
 1. Run `mkdir ~/.virtualenv` to make a folder for your environment in your Home directory.
 2. Run `python3 -m venv ~/.virtualenv/PlanForGrad` to make the virtual environment. You don't have to name it PlanForGrad.
@@ -20,7 +20,7 @@ If you are running the master copy of the app, **make sure your master is up to 
 3. Run `python3 main.py <password-to-database>`. Ask jpark3@scu.edu for the password.
 4. Open your browser and navigate to `localhost:5000` on your web browser to access the frontend.
 
-## Running on Windows 10
+## Windows 10
 1. Install [Python](https://github.com/park-junha/PlanForGrad/wiki/Install-Python3-and-Pip3).
 2. Navigate to your local repository. (`cd <path-to-repository>`)
 3. Run `python main.py <password-to-database>`. Ask jpark3@scu.edu for the password.
