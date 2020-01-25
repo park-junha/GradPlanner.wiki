@@ -11,4 +11,4 @@ If you do not have Homebrew, install Homebrew by running:
 `ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
 
 ### Windows
-Click [here](https://docs.microsoft.com/en-us/windows/wsl/install-win10) to enable the Windows Subsystem for Linux. Choose a Linux distro (perhaps Ubuntu), and then refer to above to install.
+https://gitforwindows.org/
