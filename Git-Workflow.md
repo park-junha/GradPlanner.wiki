@@ -1,4 +1,4 @@
-If you don't have Git installed on your Unix CLI, refer here: https://github.com/park-junha/PlanForGrad/wiki/Install-Git-CLI
+If you don't have Git installed on your Unix CLI, refer here: https://github.com/park-junha/PlanForGrad/wiki/Install-Git
 
 You will need to clone this repository to your local machine. 
 1. Navigate to the directory of your choice through the Unix CLI. (e.g. `cd ~/Documents` to clone in your Documents folder)
